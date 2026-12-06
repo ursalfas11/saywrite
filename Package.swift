@@ -9,7 +9,7 @@ let package = Package(
         .library(name: "SaywriteCore", targets: ["SaywriteCore"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/FluidInference/FluidAudio.git", exact: "0.17.4"),
+        .package(url: "https://github.com/FluidInference/FluidAudio.git", exact: "0.18.5"),
     ],
     targets: [
         // llama.cpp as a prebuilt XCFramework (MIT), pinned by release tag and checksum. The b-tags are
